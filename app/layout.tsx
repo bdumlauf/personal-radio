@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Personal Radio",
+  title: "Blake XM",
   description: "Create your own radio station. Record voice intros, add songs, share a link.",
   manifest: "/manifest.json",
 };

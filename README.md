@@ -1,4 +1,4 @@
-# Personal Radio
+# Blake XM
 
 Build a playlist, record your voice between tracks, share it as a link. Your friends hear it like a radio show — hosted by you.
 

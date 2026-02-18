@@ -126,7 +126,7 @@ export function RadioPlayer({ station, tracks, creatorName }: RadioPlayerProps) 
       {/* Footer */}
       <div className="pb-4 text-center">
         <p className="text-xs text-[var(--muted)]/50">
-          Made with Personal Radio
+          Made with Blake XM
         </p>
       </div>
     </div>

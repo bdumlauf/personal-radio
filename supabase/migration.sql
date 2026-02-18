@@ -1,4 +1,4 @@
--- Personal Radio — Database Schema
+-- Blake XM — Database Schema
 -- Run this in the Supabase SQL Editor (https://supabase.com/dashboard → SQL Editor)
 
 -- 1. Creators table

@@ -42,17 +42,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const firstArt = data.tracks[0]?.album_art_url;
 
   return {
-    title: `${station.title} — Personal Radio`,
+    title: `${station.title} — Blake XM`,
     description: `A radio show by ${creatorName}. ${trackCount} tracks.`,
     openGraph: {
-      title: `${station.title} — Personal Radio`,
+      title: `${station.title} — Blake XM`,
       description: `A radio show by ${creatorName}. ${trackCount} tracks. Tap to listen.`,
       type: "music.playlist",
       images: firstArt ? [{ url: firstArt, width: 640, height: 640 }] : [],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${station.title} — Personal Radio`,
+      title: `${station.title} — Blake XM`,
       description: `A radio show by ${creatorName}. ${trackCount} tracks.`,
     },
   };

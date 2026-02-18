@@ -5,7 +5,7 @@ export default function Home() {
     <main className="flex min-h-dvh flex-col items-center justify-center px-6 text-center">
       <div className="max-w-lg">
         <div className="mb-8 text-6xl">📻</div>
-        <h1 className="mb-4 text-4xl font-bold tracking-tight">Personal Radio</h1>
+        <h1 className="mb-4 text-4xl font-bold tracking-tight">Blake XM</h1>
         <p className="mb-8 text-lg text-[var(--muted)]">
           Build a playlist, record your voice between tracks, share it as a link.
           Your friends hear it like a radio show — hosted by you.

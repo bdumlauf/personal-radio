@@ -1,11 +1,11 @@
-# Personal Radio — Setup Guide
+# Blake XM — Setup Guide
 
 ## 1. Spotify Developer App
 
 1. Go to [Spotify Developer Dashboard](https://developer.spotify.com/dashboard)
 2. Click **Create App**
 3. Fill in:
-   - App name: `Personal Radio`
+   - App name: `Blake XM`
    - App description: anything
    - Redirect URI: `http://localhost:3000/auth/callback`
    - Which API/SDKs: **Web API**

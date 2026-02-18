@@ -1,6 +1,6 @@
 {
-  "name": "Personal Radio",
-  "short_name": "Radio",
+  "name": "Blake XM",
+  "short_name": "Blake XM",
   "description": "Create your own radio station",
   "start_url": "/",
   "display": "standalone",
